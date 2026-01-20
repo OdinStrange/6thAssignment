@@ -45,7 +45,7 @@ void AFloor3::BeginPlay()
 	
 
 	OnItemPickedUp();
-	GetWorld()->GetTimerManager().SetTimer(Destroy);
+	//GetWorld()->GetTimerManager().SetTimer(Destroy);//
 }
  
 // Called every frame
